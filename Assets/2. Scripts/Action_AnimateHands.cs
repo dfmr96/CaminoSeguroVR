@@ -13,14 +13,6 @@ public class Action_AnimateHands : MonoBehaviour
 
     #endregion
 
-    // Start is called before the first frame update
-    //private void Start()
-    //{
-        // Not used. Will be out until we need it. 
-    //}
-
-    // Update is called once per frame
-
     private void Update()
     {
         ReadInputValues();
