@@ -6,6 +6,11 @@ TagManager:
   tags:
   - Left Hand
   - Right Hand
+  - Projectile
+  - Destroyer
+  - Water
+  - Flame
+  - Anchor
   layers:
   - Default
   - TransparentFX

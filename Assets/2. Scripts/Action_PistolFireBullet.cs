@@ -35,7 +35,7 @@ public class Action_PistolFireBullet : MonoBehaviour
 
     #region Methods in use: 
 
-    private void FireBullet(ActivateEventArgs eventArgs)
+    public void FireBullet(ActivateEventArgs eventArgs)
     {
         GameObject spawnedBullet = Instantiate(bulletPrefab);
 

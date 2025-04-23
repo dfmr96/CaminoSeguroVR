@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 1920
     height: 997
   m_ShowMode: 4
-  m_Title: Hierarchy
+  m_Title: Project
   m_RootView: {fileID: 2}
   m_MinSize: {x: 875, y: 300}
   m_MaxSize: {x: 10000, y: 10000}
@@ -1195,7 +1195,7 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs: 
+      m_SelectedIDs: 36ed0000
       m_LastClickedID: 0
       m_ExpandedIDs: 0a03ffffc603ffff8a62ffff5c66ffff8edaffff2edfffff46e0fffffce0ffff28e4fffff0e9ffffd0edffff08effffff4efffffd2f9ffffd0faffffd6faffffe4faffff2cfbffff
       m_RenameOverlay:
@@ -2202,7 +2202,7 @@ MonoBehaviour:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs: ecbf0000
     m_LastClickedID: 49132
-    m_ExpandedIDs: 00000000f0bf0000
+    m_ExpandedIDs: 0000000030ed0000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -2231,7 +2231,7 @@ MonoBehaviour:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs: 
     m_LastClickedID: 0
-    m_ExpandedIDs: 00000000f0bf0000
+    m_ExpandedIDs: 0000000030ed0000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
